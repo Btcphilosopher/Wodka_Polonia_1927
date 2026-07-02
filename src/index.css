@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Cinzel", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-brand-red: #C1624E;
+  --color-brand-red-glow: rgba(193, 98, 78, 0.08);
+  --color-brand-red-glow-strong: rgba(193, 98, 78, 0.2);
+  --color-brand-dark: #F4F1EE;
+  --color-brand-gray: #EBE8E4;
+  --color-brand-light-gray: #FFFFFF;
+  --color-brand-border: rgba(28, 28, 28, 0.12);
+  
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-soundwave: soundwave 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes soundwave {
+  0% { transform: scaleY(0.3); }
+  100% { transform: scaleY(1); }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F1EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #EBE8E4;
+  border-radius: 3px;
+  border: 1px solid rgba(28, 28, 28, 0.1);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C1624E;
+}
+
+body {
+  background-color: #F4F1EE;
+  color: #1C1C1C;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom styles for high-end look */
+.glow-text-red {
+  text-shadow: 0 1px 3px rgba(193, 98, 78, 0.15);
+}
+
+.glow-box-red {
+  box-shadow: 0 12px 40px rgba(28, 28, 28, 0.06);
+}
+
+.glow-box-red-hover:hover {
+  box-shadow: 0 16px 48px rgba(28, 28, 28, 0.09);
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Wódka Polonia 1927",
+  "description": "A high-end, responsive Web3 experience and showcase page for Wódka Polonia 1927, featuring a futuristic design, interactive wallet connection, and NFT collectibles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
